@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TSG Construction | Exeter Builders, Renovations & Extensions</title>
+  <meta name="description" content="TSG Construction is an Exeter building company delivering extensions, renovations, kitchens, bathrooms, carpentry, and property improvements across Devon and the South West." />
+  <meta property="og:title" content="TSG Construction | Exeter Builders, Renovations & Extensions" />
+  <meta property="og:description" content="A modern one-page website concept for TSG Construction, focused on conversions, trust, and clear service positioning." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Art direction: Exeter construction firm → grounded, architectural, calm confidence.
+       Palette: warm neutral surfaces with deep slate and muted teal accents.
+       Typography: Instrument Serif + Inter for premium but practical tone.
+       Density: balanced, spacious in hero and tighter in service sections. */
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+
+      --space-1: 0.25rem;
+      --space-2: 0.5rem;
+      --space-3: 0.75rem;
+      --space-4: 1rem;
+      --space-5: 1.25rem;
+      --space-6: 1.5rem;
+      --space-8: 2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --space-20: 5rem;
+      --space-24: 6rem;
+
+      --color-bg: #f5f1eb;
+      --color-surface: #faf8f4;
+      --color-surface-2: #f0ebe4;
+      --color-surface-offset: #e9e1d7;
+      --color-border: rgba(39, 35, 29, 0.12);
+      --color-divider: rgba(39, 35, 29, 0.09);
+      --color-text: #23201c;
+      --color-text-muted: #6e6860;
+      --color-text-faint: #9c958c;
+      --color-text-inverse: #f7f4ef;
+      --color-primary: #24555a;
+      --color-primary-hover: #183f43;
+      --color-primary-highlight: #d6e2e1;
+      --color-accent: #8d6648;
+      --shadow-sm: 0 1px 2px rgba(30, 26, 22, 0.06), 0 10px 30px rgba(30, 26, 22, 0.04);
+      --shadow-md: 0 4px 12px rgba(30, 26, 22, 0.08), 0 18px 44px rgba(30, 26, 22, 0.08);
+      --radius-sm: 0.375rem;
+      --radius-md: 0.75rem;
+      --radius-lg: 1rem;
+      --radius-xl: 1.5rem;
+      --radius-full: 9999px;
+      --content-default: 1140px;
+      --font-display: 'Instrument Serif', Georgia, serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+      --transition-interactive: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    [data-theme="dark"] {
+      --color-bg: #141311;
+      --color-surface: #1c1a18;
+      --color-surface-2: #24211f;
+      --color-surface-offset: #2b2723;
+      --color-border: rgba(234, 228, 219, 0.12);
+      --color-divider: rgba(234, 228, 219, 0.1);
+      --color-text: #e7e1d9;
+      --color-text-muted: #aca59c;
+      --color-text-faint: #7c756d;
+      --color-text-inverse: #161411;
+      --color-primary: #5f959b;
+      --color-primary-hover: #76a8ad;
+      --color-primary-highlight: #223337;
+      --color-accent: #c59c78;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,.18), 0 8px 24px rgba(0,0,0,.18);
+      --shadow-md: 0 4px 12px rgba(0,0,0,.25), 0 18px 44px rgba(0,0,0,.28);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100dvh;
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      line-height: 1.6;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    :focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 3px;
+      border-radius: var(--radius-sm);
+    }
+    .skip-link {
+      position: absolute;
+      left: var(--space-4);
+      top: -3rem;
+      background: var(--color-primary);
+      color: var(--color-text-inverse);
+      padding: var(--space-3) var(--space-4);
+      border-radius: var(--radius-full);
+      z-index: 100;
+    }
+    .skip-link:focus { top: var(--space-4); }
+    .container {
+      width: min(calc(100% - 2rem), var(--content-default));
+      margin-inline: auto;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: 0.45rem 0.8rem;
+      border-radius: var(--radius-full);
+      background: color-mix(in srgb, var(--color-primary) 8%, var(--color-surface));
+      color: var(--color-primary);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .section {
+      padding-block: clamp(var(--space-12), 8vw, var(--space-24));
+      border-top: 1px solid var(--color-divider);
+    }
+    .section:first-of-type { border-top: none; }
+    .section-head {
+      display: grid;
+      gap: var(--space-4);
+      margin-bottom: var(--space-10);
+      max-width: 48rem;
+    }
+    .section-head h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      font-weight: 500;
+    }
+    .section-head p { color: var(--color-text-muted); }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: color-mix(in srgb, var(--color-bg) 86%, transparent);
+      border-bottom: 1px solid transparent;
+    }
+    .site-header.scrolled {
+      border-color: var(--color-divider);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav {
+      min-height: 5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-3);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.75rem;
+      display: grid;
+      place-items: center;
+      background: var(--color-text);
+      color: var(--color-text-inverse);
+      box-shadow: var(--shadow-sm);
+      flex-shrink: 0;
+    }
+    .brand-mark svg { width: 1.35rem; height: 1.35rem; }
+    .brand-copy small {
+      display: block;
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .brand-copy span {
+      display: block;
+      font-size: var(--text-sm);
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: var(--space-5);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+    .theme-toggle,
+    .menu-toggle {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      color: var(--color-text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .menu-toggle { display: inline-grid; }
+    .mobile-panel {
+      display: none;
+      padding-bottom: var(--space-4);
+    }
+    .mobile-panel.open { display: grid; }
+    .mobile-panel a {
+      padding: 0.9rem 0;
+      border-top: 1px solid var(--color-divider);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    .btn {
+      min-height: 3rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      padding: 0.9rem 1.25rem;
+      border-radius: var(--radius-full);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform var(--transition-interactive), background var(--transition-interactive), color var(--transition-interactive), border-color var(--transition-interactive), box-shadow var(--transition-interactive);
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--color-primary);
+      color: var(--color-text-inverse);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-primary:hover { background: var(--color-primary-hover); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--color-text);
+      border-color: var(--color-border);
+    }
+
+    .hero {
+      padding-block: clamp(4.5rem, 11vw, 8rem) clamp(3rem, 7vw, 6rem);
+    }
+    .hero-grid {
+      display: grid;
+      gap: var(--space-10);
+      align-items: end;
+    }
+    .hero-copy {
+      display: grid;
+      gap: var(--space-5);
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 6vw, 5.75rem);
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+      font-weight: 500;
+      max-width: 11ch;
+    }
+    .hero p {
+      color: var(--color-text-muted);
+      max-width: 38rem;
+      font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      padding-top: var(--space-2);
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+    .hero-panel {
+      background: linear-gradient(180deg, color-mix(in srgb, var(--color-surface) 92%, white 8%), var(--color-surface-2));
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+    .panel-top {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--color-divider);
+    }
+    .metric {
+      background: var(--color-surface);
+      padding: var(--space-5);
+    }
+    .metric span {
+      display: block;
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      margin-bottom: var(--space-2);
+    }
+    .metric strong {
+      display: block;
+      font-size: clamp(1.35rem, 2vw, 1.9rem);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+    .panel-body {
+      display: grid;
+      gap: var(--space-6);
+      padding: var(--space-6);
+    }
+    .diagram {
+      aspect-ratio: 5 / 4;
+      border-radius: calc(var(--radius-xl) - var(--space-6));
+      background:
+        linear-gradient(135deg, rgba(36,85,90,0.14), rgba(141,102,72,0.08)),
+        repeating-linear-gradient(90deg, transparent 0 54px, rgba(35,32,28,0.04) 54px 55px),
+        linear-gradient(180deg, var(--color-surface), var(--color-surface-offset));
+      border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
+      position: relative;
+      overflow: hidden;
+    }
+    .diagram::before,
+    .diagram::after {
+      content: "";
+      position: absolute;
+      background: var(--color-text);
+      opacity: 0.92;
+    }
+    .diagram::before {
+      inset: 18% 12% auto auto;
+      width: 52%;
+      height: 42%;
+      clip-path: polygon(0 100%, 22% 0, 100% 0, 78% 100%);
+    }
+    .diagram::after {
+      inset: auto 10% 14% auto;
+      width: 66%;
+      height: 0.45rem;
+      background: color-mix(in srgb, var(--color-text) 72%, var(--color-bg));
+    }
+    .diagram-note {
+      display: grid;
+      gap: var(--space-2);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+    .diagram-note strong {
+      color: var(--color-text);
+      font-size: var(--text-base);
+    }
+
+    .services-grid,
+    .proof-grid,
+    .projects-grid,
+    .faq-grid,
+    .contact-grid,
+    .coverage-grid,
+    .process-grid {
+      display: grid;
+      gap: var(--space-4);
+    }
+    .card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5);
+      box-shadow: var(--shadow-sm);
+    }
+    .card h3 {
+      font-size: var(--text-lg);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: var(--space-3);
+    }
+    .card p,
+    .card li { color: var(--color-text-muted); }
+    .service-card {
+      display: grid;
+      gap: var(--space-4);
+      min-height: 100%;
+    }
+    .service-card .chip,
+    .project-card .chip,
+    .process-step .chip {
+      display: inline-flex;
+      align-items: center;
+      align-self: start;
+      width: fit-content;
+      padding: 0.4rem 0.7rem;
+      border-radius: var(--radius-full);
+      background: var(--color-primary-highlight);
+      color: var(--color-primary);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .service-card ul {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+      font-size: var(--text-sm);
+    }
+    .service-card li::before {
+      content: "— ";
+      color: var(--color-accent);
+    }
+
+    .proof-grid .card strong {
+      display: block;
+      font-size: var(--text-xl);
+      line-height: 1;
+      margin-bottom: var(--space-2);
+      letter-spacing: -0.04em;
+    }
+    .proof-grid .card span {
+      display: block;
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    .feature-band {
+      background: var(--color-text);
+      color: var(--color-text-inverse);
+      border-radius: var(--radius-xl);
+      padding: clamp(var(--space-8), 4vw, var(--space-12));
+      display: grid;
+      gap: var(--space-8);
+      box-shadow: var(--shadow-md);
+    }
+    .feature-band h2 { color: var(--color-text-inverse); }
+    .feature-band p { color: rgba(247,244,239,0.72); }
+    .feature-columns {
+      display: grid;
+      gap: var(--space-4);
+    }
+    .feature-columns article {
+      padding-top: var(--space-4);
+      border-top: 1px solid rgba(247,244,239,0.12);
+    }
+    .feature-columns h3 {
+      font-size: var(--text-base);
+      margin-bottom: var(--space-2);
+      letter-spacing: -0.02em;
+    }
+
+    .process-step {
+      display: grid;
+      gap: var(--space-4);
+      padding: var(--space-5);
+      background: color-mix(in srgb, var(--color-surface) 88%, var(--color-surface-2));
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-border);
+    }
+    .process-step h3 { font-size: var(--text-base); }
+    .process-step p { color: var(--color-text-muted); font-size: var(--text-sm); }
+
+    .project-card {
+      display: grid;
+      gap: var(--space-4);
+      overflow: hidden;
+    }
+    .project-visual {
+      aspect-ratio: 4 / 3;
+      border-radius: calc(var(--radius-lg) - var(--space-2));
+      background:
+        linear-gradient(160deg, rgba(36,85,90,0.18), rgba(141,102,72,0.09)),
+        linear-gradient(180deg, var(--color-surface-offset), var(--color-surface));
+      position: relative;
+      overflow: hidden;
+      border: 1px solid color-mix(in srgb, var(--color-text) 8%, transparent);
+    }
+    .project-visual::before {
+      content: "";
+      position: absolute;
+      inset: 18% 14% 22% 14%;
+      background: color-mix(in srgb, var(--color-text) 88%, var(--color-bg));
+      clip-path: polygon(0 100%, 14% 54%, 36% 54%, 36% 0, 100% 0, 100% 100%);
+      opacity: 0.9;
+    }
+    .project-visual::after {
+      content: "";
+      position: absolute;
+      inset: auto 12% 14% 12%;
+      height: 0.55rem;
+      background: color-mix(in srgb, var(--color-text) 74%, transparent);
+      border-radius: var(--radius-full);
+      opacity: 0.65;
+    }
+    .project-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+
+    .coverage-grid .card,
+    .faq-item,
+    .contact-card { min-height: 100%; }
+    .faq-item {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5);
+    }
+    .faq-item h3 {
+      font-size: var(--text-base);
+      margin-bottom: var(--space-2);
+      letter-spacing: -0.02em;
+    }
+    .faq-item p { color: var(--color-text-muted); }
+
+    .contact-wrap {
+      background: linear-gradient(180deg, color-mix(in srgb, var(--color-surface) 84%, white 16%), var(--color-surface-2));
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-xl);
+      padding: clamp(var(--space-8), 5vw, var(--space-12));
+      box-shadow: var(--shadow-md);
+    }
+    .contact-grid { align-items: start; }
+    .contact-list {
+      display: grid;
+      gap: var(--space-4);
+    }
+    .contact-list a:hover { color: var(--color-primary); }
+    .contact-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-5);
+    }
+    .contact-card h3 {
+      font-size: var(--text-base);
+      margin-bottom: var(--space-2);
+    }
+    .contact-card p,
+    .contact-card li { color: var(--color-text-muted); }
+    .contact-card ul {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+      font-size: var(--text-sm);
+      margin-top: var(--space-3);
+    }
+
+    .site-footer {
+      padding: var(--space-8) 0 var(--space-10);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+      padding-top: var(--space-4);
+      border-top: 1px solid var(--color-divider);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 500ms ease, transform 500ms ease;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (min-width: 768px) {
+      .proof-grid,
+      .coverage-grid,
+      .contact-grid,
+      .feature-columns,
+      .faq-grid,
+      .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .services-grid,
+      .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .contact-grid { gap: var(--space-6); }
+      .footer-row { flex-direction: row; justify-content: space-between; align-items: center; }
+    }
+
+    @media (min-width: 980px) {
+      .nav-links { display: inline-flex; }
+      .menu-toggle, .mobile-panel { display: none !important; }
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(21rem, 0.9fr);
+      }
+      .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .projects-grid { grid-template-columns: 1.1fr 0.9fr 1fr; }
+      .projects-grid .project-card:first-child { grid-row: span 2; }
+      .process-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .proof-grid { grid-template-columns: 1.1fr 0.9fr 1fr; }
+      .coverage-grid { grid-template-columns: 1fr 1fr 1fr; }
+      .contact-grid { grid-template-columns: 1.15fr 0.85fr; }
+      .feature-columns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="TSG Construction home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 15.5L12 4l9 11.5" />
+            <path d="M6.5 15.5V20h11v-4.5" />
+            <path d="M10 20v-4.2h4V20" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <small>Exeter, Devon</small>
+          <span>TSG Construction</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#projects">Projects</a>
+        <a href="#coverage">Areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Switch colour theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="btn btn-primary" href="#contact">Request a quote</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="container mobile-panel" id="mobile-menu">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#projects">Projects</a>
+      <a href="#coverage">Areas</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Exeter builders for considered home improvement</span>
+          <h1>Extensions, renovations, kitchens and building work done with clarity.</h1>
+          <p>TSG Construction is positioned here as a dependable Exeter building company for homeowners and commercial clients who want one contractor for structural work, interiors, carpentry and property improvements across Devon and the wider South West.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Request a free quote</a>
+            <a class="btn btn-secondary" href="#services">View services</a>
+          </div>
+          <div class="hero-meta" aria-label="Business highlights">
+            <span>Exeter based</span>
+            <span>Domestic & commercial</span>
+            <span>Extensions, renovations & maintenance</span>
+          </div>
+        </div>
+        <aside class="hero-panel reveal" aria-label="Business summary panel">
+          <div class="panel-top">
+            <div class="metric">
+              <span>Established</span>
+              <strong>2018</strong>
+            </div>
+            <div class="metric">
+              <span>Focus</span>
+              <strong>Build + Improve</strong>
+            </div>
+            <div class="metric">
+              <span>Area</span>
+              <strong>Exeter & Devon</strong>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="diagram" aria-hidden="true"></div>
+            <div class="diagram-note">
+              <strong>A sharper website should make the offer obvious in one glance.</strong>
+              <span>This concept tightens the positioning around extensions, renovations, kitchens, bathrooms, carpentry and property maintenance, instead of a vague “we do everything” builder message.</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container proof-grid">
+        <article class="card reveal">
+          <strong>Private & commercial</strong>
+          <span>Structured to appeal to homeowners planning bigger works and businesses needing dependable building support.</span>
+        </article>
+        <article class="card reveal">
+          <strong>Multi-trade capability</strong>
+          <span>Extensions, lofts, kitchens, bathrooms, carpentry and property maintenance presented as one joined-up service.</span>
+        </article>
+        <article class="card reveal">
+          <strong>South West coverage</strong>
+          <span>Exeter-led, with Devon, Torbay, Plymouth and surrounding areas clearly signposted for local trust.</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Make the service range clearer, tighter and easier to buy.</h2>
+          <p>The current business appears broad, so this version groups the offer into distinct categories that feel practical and high-value rather than generic.</p>
+        </div>
+        <div class="services-grid">
+          <article class="card service-card reveal">
+            <span class="chip">01</span>
+            <div>
+              <h3>Extensions & loft conversions</h3>
+              <p>Positioned for homeowners who want more space without moving, with a focus on structural clarity and a smoother build journey.</p>
+            </div>
+            <ul>
+              <li>Rear and side extensions</li>
+              <li>Loft conversion planning and build support</li>
+              <li>Structural alterations and layout improvement</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <span class="chip">02</span>
+            <div>
+              <h3>Renovations & refurbishments</h3>
+              <p>For full property updates, reconfiguration work and general improvement projects that need a contractor able to coordinate multiple trades.</p>
+            </div>
+            <ul>
+              <li>House renovations</li>
+              <li>Internal refurbishment works</li>
+              <li>Finish upgrades with practical project oversight</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <span class="chip">03</span>
+            <div>
+              <h3>Kitchens & bathrooms</h3>
+              <p>Sharper positioning around rooms customers instantly understand as high-value, trust-sensitive parts of the home.</p>
+            </div>
+            <ul>
+              <li>Kitchen fitting and installation</li>
+              <li>Bathroom installation works</li>
+              <li>Joinery, layout and finish coordination</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <span class="chip">04</span>
+            <div>
+              <h3>Carpentry & general building</h3>
+              <p>The broad capability stays visible, but is framed as skilled practical work rather than vague catch-all messaging.</p>
+            </div>
+            <ul>
+              <li>General building works</li>
+              <li>Carpentry and finishing details</li>
+              <li>Domestic and commercial improvements</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <span class="chip">05</span>
+            <div>
+              <h3>Property maintenance</h3>
+              <p>Presented as a dependable ongoing service for property owners who want one team for smaller works as well as larger projects.</p>
+            </div>
+            <ul>
+              <li>Repairs and improvement works</li>
+              <li>Refurbishment support</li>
+              <li>Ongoing maintenance requirements</li>
+            </ul>
+          </article>
+          <article class="card service-card reveal">
+            <span class="chip">06</span>
+            <div>
+              <h3>Private & commercial projects</h3>
+              <p>This final card gives the business breadth without diluting the main residential conversion angle.</p>
+            </div>
+            <ul>
+              <li>Home improvement projects</li>
+              <li>Commercial building support</li>
+              <li>Flexible project scope across the South West</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container feature-band reveal">
+        <div class="section-head" style="margin-bottom:0;">
+          <span class="eyebrow" style="background:rgba(247,244,239,0.12); color:var(--color-text-inverse);">Why this direction works</span>
+          <h2>Trust, clarity and local relevance should do more than generic builder copy.</h2>
+          <p>This concept is built to feel like a real Exeter building company, but with stronger hierarchy, better service packaging and a more current visual tone than a typical template trades site.</p>
+        </div>
+        <div class="feature-columns">
+          <article>
+            <h3>Local first</h3>
+            <p>Exeter appears early and often, so the company feels rooted in a place, not like a vague regional contractor.</p>
+          </article>
+          <article>
+            <h3>Services people actually search for</h3>
+            <p>Extensions, loft conversions, kitchens and renovations are clearer and more commercially meaningful than broad construction wording.</p>
+          </article>
+          <article>
+            <h3>One contractor, multiple scopes</h3>
+            <p>The breadth remains a strength, but it is organised in a way that makes the offer easier to trust and easier to contact.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Process</span>
+          <h2>A better website should reduce uncertainty before anyone picks up the phone.</h2>
+          <p>Even without an explicit published process, a simple step structure helps the business feel more organised and professional to prospective clients.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step reveal">
+            <span class="chip">Step 1</span>
+            <h3>Initial conversation</h3>
+            <p>Start with the project type, goals, timeframe and location so the enquiry feels handled properly from the beginning.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="chip">Step 2</span>
+            <h3>Site visit & scope review</h3>
+            <p>Discuss practical constraints, budget expectations and the level of work required before pricing is shaped.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="chip">Step 3</span>
+            <h3>Quote & planning</h3>
+            <p>Present the work clearly so clients understand what is included and what comes next.</p>
+          </article>
+          <article class="process-step reveal">
+            <span class="chip">Step 4</span>
+            <h3>Build & completion</h3>
+            <p>Deliver the agreed work with reliable communication and a finish that supports referrals and repeat trust.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Project types</span>
+          <h2>Use project examples to make the company feel tangible.</h2>
+          <p>These are placeholder case-study blocks designed to show how the website could sell real-world capability once proper project photography is added.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-visual" aria-hidden="true"></div>
+            <span class="chip">Featured build</span>
+            <div>
+              <h3>Contemporary home extension in Exeter</h3>
+              <p>A lead project used to demonstrate planning, structural work and a cleaner transition between old and new living space.</p>
+            </div>
+            <div class="project-meta"><span>Extension</span><span>Exeter</span><span>Residential</span></div>
+          </article>
+          <article class="card project-card reveal">
+            <div class="project-visual" aria-hidden="true"></div>
+            <span class="chip">Loft conversion</span>
+            <div>
+              <h3>Attic space turned into usable living area</h3>
+              <p>Shows the company as capable of practical transformation, not just general maintenance work.</p>
+            </div>
+            <div class="project-meta"><span>Loft</span><span>Devon</span><span>Home upgrade</span></div>
+          </article>
+          <article class="card project-card reveal">
+            <div class="project-visual" aria-hidden="true"></div>
+            <span class="chip">Kitchen</span>
+            <div>
+              <h3>Kitchen refit with coordinated joinery</h3>
+              <p>A stronger way to sell joinery, installation and finish quality in a format people instantly recognise.</p>
+            </div>
+            <div class="project-meta"><span>Kitchen</span><span>Exeter</span><span>Interior</span></div>
+          </article>
+          <article class="card project-card reveal">
+            <div class="project-visual" aria-hidden="true"></div>
+            <span class="chip">Bathroom</span>
+            <div>
+              <h3>Bathroom installation with full-room update</h3>
+              <p>A useful trust-building category for homeowners making finish-sensitive decisions.</p>
+            </div>
+            <div class="project-meta"><span>Bathroom</span><span>South West</span><span>Residential</span></div>
+          </article>
+          <article class="card project-card reveal">
+            <div class="project-visual" aria-hidden="true"></div>
+            <span class="chip">Maintenance</span>
+            <div>
+              <h3>Ongoing property works for a commercial client</h3>
+              <p>Keeps the commercial side visible without letting it overpower the stronger residential conversion angle.</p>
+            </div>
+            <div class="project-meta"><span>Commercial</span><span>Maintenance</span><span>Repeat work</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="coverage">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Areas covered</span>
+          <h2>Keep the service geography practical and visible.</h2>
+          <p>The public business information points to Exeter, Devon, Torbay, Plymouth and the wider South West, so the site should make that easy to scan.</p>
+        </div>
+        <div class="coverage-grid">
+          <article class="card reveal">
+            <h3>Exeter</h3>
+            <p>The strongest homepage location anchor and the best place to build local relevance in the hero, service section and contact area.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Devon & Torbay</h3>
+            <p>Useful regional framing for extension, renovation and maintenance enquiries beyond the immediate city centre.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Plymouth & nearby South West areas</h3>
+            <p>Keeps the wider operating footprint visible without letting the local Exeter identity get diluted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Answer the questions that usually slow down the first enquiry.</h2>
+          <p>A compact FAQ helps the business feel established and saves the visitor from having to guess whether the job is a fit.</p>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-item reveal">
+            <h3>What kind of work does TSG Construction take on?</h3>
+            <p>This concept positions the business around extensions, loft conversions, renovations, kitchens, bathrooms, carpentry, general building and ongoing property maintenance.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Do you provide free quotes?</h3>
+            <p>The public business messaging references free quotes, so this site keeps that as the main conversion action throughout.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Do you work for both domestic and commercial clients?</h3>
+            <p>Yes. The company’s public information suggests both private and commercial work, so the site makes that clear without losing focus.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Do you only cover Exeter?</h3>
+            <p>No. Exeter is the main local anchor, but the business also appears to serve Devon, Torbay, Plymouth and nearby South West areas.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Can you handle both larger renovations and smaller improvement works?</h3>
+            <p>That is one of the business’s practical strengths, and this design keeps both bigger project work and maintenance-level work visible.</p>
+          </article>
+          <article class="faq-item reveal">
+            <h3>Why position the company this way?</h3>
+            <p>Because clearer service packaging and stronger local framing make the business easier to trust, easier to understand and more likely to get contacted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-wrap reveal">
+        <div class="contact-grid">
+          <div>
+            <div class="section-head" style="margin-bottom: var(--space-6);">
+              <span class="eyebrow">Contact</span>
+              <h2>Turn the site into a cleaner quote request path.</h2>
+              <p>This section keeps the next step simple: service area, business identity and a straightforward call to request a free quote.</p>
+            </div>
+            <div class="contact-list">
+              <a href="mailto:hello@tsgconstruction.co.uk">hello@tsgconstruction.co.uk</a>
+              <a href="tel:+440000000000">Call for a free quote</a>
+              <p>Holly House, 21d Chudleigh Road, Alphington, Exeter, England, EX2 8TS</p>
+              <p>TSG Construction Ltd</p>
+            </div>
+            <div class="hero-actions" style="margin-top: var(--space-6);">
+              <a class="btn btn-primary" href="mailto:hello@tsgconstruction.co.uk">Email the team</a>
+              <a class="btn btn-secondary" href="#top">Back to top</a>
+            </div>
+          </div>
+          <aside class="contact-card">
+            <h3>What to swap before sending this live</h3>
+            <p>This demo is intentionally designed as a sharper outreach concept. Replace placeholders with real contact details, job photography, testimonials and completed project examples before production use.</p>
+            <ul>
+              <li>Confirm preferred phone number and enquiry email.</li>
+              <li>Add genuine project photography and case studies.</li>
+              <li>Replace assumption-led copy with approved wording.</li>
+              <li>Optionally add testimonials, accreditations or review badges.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Concept website for TSG Construction — built as a cleaner, more conversion-focused Exeter trade site demo.</p>
+      <p>Designed as a single-file HTML concept for GitHub and Vercel deployment.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggle = document.querySelector('[data-theme-toggle]');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      let theme = prefersDark ? 'dark' : 'light';
+      root.setAttribute('data-theme', theme);
+
+      function renderThemeIcon(mode) {
+        toggle.innerHTML = mode === 'dark'
+          ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>'
+          : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+        toggle.setAttribute('aria-label', mode === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      }
+      renderThemeIcon(theme);
+
+      toggle.addEventListener('click', function () {
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+        renderThemeIcon(theme);
+      });
+
+      const header = document.querySelector('.site-header');
+      window.addEventListener('scroll', function () {
+        header.classList.toggle('scrolled', window.scrollY > 10);
+      }, { passive: true });
+
+      const menuButton = document.querySelector('.menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuButton && mobileMenu) {
+        menuButton.addEventListener('click', function () {
+          const open = mobileMenu.classList.toggle('open');
+          menuButton.setAttribute('aria-expanded', String(open));
+        });
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.classList.remove('open');
+            menuButton.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      document.querySelectorAll('.reveal').forEach(function(el) {
+        observer.observe(el);
+      });
+    })();
+  </script>
+</body>
+</html>
